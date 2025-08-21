@@ -1,4 +1,9 @@
 import type { Metadata } from "next";
+// Ensure we run with Node.js runtime to allow spawning child processes
+export const runtime = 'nodejs';
+
+// Start OpenCode backend on server boot (no-op on client)
+import "@/lib/start-opencode";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "@copilotkit/react-ui/styles.css";
