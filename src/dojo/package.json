@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:with-backend": "OPENCODE_AUTO_START=0 sh -c 'opencode serve & next dev'",
     "build": "next build",
     "start": "next start",
+    "start:with-backend": "OPENCODE_AUTO_START=0 sh -c 'opencode serve & next start'",
     "lint": "next lint",
     "test": "vitest",
     "test:watch": "vitest --watch",
