@@ -1,0 +1,11 @@
+packages:
+  - src/*
+
+onlyBuiltDependencies:
+  - '@scarf/scarf'
+  - '@tailwindcss/oxide'
+  - esbuild
+  - msw
+  - protobufjs
+  - sharp
+  - unrs-resolver
